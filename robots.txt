@@ -1,0 +1,17 @@
+# robots.txt for Shah Faisal Khalil Portfolio
+# https://shahfaisalkhalil.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://shahfaisalkhalil.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Block common bots from unnecessary paths
+User-agent: *
+Disallow: /api/
+Disallow: /_next/
+Disallow: /node_modules/
